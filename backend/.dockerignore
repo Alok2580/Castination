@@ -1,0 +1,22 @@
+# Dependencies and build artifacts
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VCS
+.git
+.gitignore
+
+# Env and local config
+.env
+
+# Docker context files (exclude themselves)
+Dockerfile
+.dockerignore
+
+# OS/editor
+.DS_Store
+*.swp
+*.swo
+
